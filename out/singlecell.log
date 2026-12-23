@@ -1,0 +1,122 @@
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM SCOT {'foscttm': 0.18854327170005133, 'acc': 51.41242937853108} 1s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.2 0.05 {'foscttm': 0.420294042116076, 'acc': 16.94915254237288} 0s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.3 0.05 {'foscttm': 0.6196070878274267, 'acc': 13.559322033898304} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.4 0.05 {'foscttm': 0.6565870570107858, 'acc': 7.344632768361582} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.5 0.05 {'foscttm': 0.6781587057010786, 'acc': 1.1299435028248588} 2s
+scGEM 0.6 0.05 {'foscttm': 0.6675815356959425, 'acc': 12.429378531073446} 1s
+scGEM 0.7 0.05 {'foscttm': 0.6680790960451978, 'acc': 12.429378531073446} 1s
+scGEM 0.8 0.05 {'foscttm': 0.180036594761171, 'acc': 57.06214689265536} 1s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.2 0.02 {'foscttm': 0.4146924756034926, 'acc': 27.683615819209038} 0s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.3 0.02 {'foscttm': 0.6107152028762198, 'acc': 11.299435028248588} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.4 0.02 {'foscttm': 0.6361710323574731, 'acc': 9.03954802259887} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.5 0.02 {'foscttm': 0.6667148176682075, 'acc': 6.779661016949152} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.6 0.02 {'foscttm': 0.6590427580893683, 'acc': 10.16949152542373} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.7 0.02 {'foscttm': 0.6666987673343605, 'acc': 12.429378531073446} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.8 0.02 {'foscttm': 0.17941063174114022, 'acc': 63.2768361581921} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.2 0.01 {'foscttm': 0.41098484848484845, 'acc': 24.858757062146893} 1s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.3 0.01 {'foscttm': 0.604343220338983, 'acc': 11.299435028248588} 0s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.4 0.01 {'foscttm': 0.6215973292244479, 'acc': 9.03954802259887} 3s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.5 0.01 {'foscttm': 0.6532485875706214, 'acc': 5.084745762711865} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.6 0.01 {'foscttm': 0.670871854134566, 'acc': 8.47457627118644} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.7 0.01 {'foscttm': 0.6539387519260401, 'acc': 11.299435028248588} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+scGEM 0.8 0.01 {'foscttm': 0.2298728813559322, 'acc': 50.282485875706215} 2s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq SCOT {'foscttm': 0.1496322005328892, 'acc': 93.6007640878701} 156s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.2 0.05 {'foscttm': 0.19523139042443036, 'acc': 87.20152817574021} 41s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.3 0.05 {'foscttm': 0.1558326530686784, 'acc': 93.98280802292264} 112s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.4 0.05 {'foscttm': 0.15413838317984005, 'acc': 94.26934097421203} 111s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.5 0.05 {'foscttm': 0.40998363712400543, 'acc': 43.935052531041066} 103s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.6 0.05 {'foscttm': 0.6233182853313026, 'acc': 5.635148042024833} 110s
+SNAREseq 0.7 0.05 {'foscttm': 0.6321918583734644, 'acc': 5.5396370582617} 97s
+SNAREseq 0.8 0.05 {'foscttm': 0.6383475686702059, 'acc': 5.062082139446036} 64s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.2 0.02 {'foscttm': 0.2501045507422646, 'acc': 78.12798471824259} 64s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.3 0.02 {'foscttm': 0.16252435712707344, 'acc': 93.40974212034384} 112s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.4 0.02 {'foscttm': 0.156118912087892, 'acc': 94.1738299904489} 110s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.5 0.02 {'foscttm': 0.2703654801755357, 'acc': 68.76790830945558} 120s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.6 0.02 {'foscttm': 0.5463150657163051, 'acc': 24.641833810888254} 117s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.7 0.02 {'foscttm': 0.6229156051798729, 'acc': 15.18624641833811} 111s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.8 0.02 {'foscttm': 0.6293530089612314, 'acc': 4.966571155682904} 117s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.2 0.01 {'foscttm': 0.27539898206840635, 'acc': 74.40305635148043} 217s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:642: UserWarning: Warning: numerical errors at iteration 0
+  warnings.warn("Warning: numerical errors at iteration %d" % ii)
+SNAREseq 0.3 0.01 None 24s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.4 0.01 {'foscttm': 0.1607638869865828, 'acc': 93.98280802292264} 162s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.5 0.01 {'foscttm': 0.2715173645542851, 'acc': 68.67239732569246} 117s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.6 0.01 {'foscttm': 0.4574483044517615, 'acc': 36.48519579751671} 107s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.7 0.01 {'foscttm': 0.6194220581064721, 'acc': 15.090735434574976} 118s
+/usr/local/lib/python3.13/site-packages/ot/bregman/_sinkhorn.py:666: UserWarning: Sinkhorn did not converge. You might want to increase the number of iterations `numItermax` or the regularization parameter `reg`.
+  warnings.warn(
+SNAREseq 0.8 0.01 {'foscttm': 0.6210473884229, 'acc': 14.995224450811842} 111s

@@ -1,0 +1,45 @@
+0 U2M OT 57.0 1s
+0 U2M Sinkhorn 64.6 0s
+0 U2M GL-OT 65.2 6s
+0 U2M FGW 61.8 14s
+0 U2M Linear 63.1 1s
+0 U2M UOT 65.1 0s
+0 U2M F-InfoOT 66.9 0s
+0 U2M F-InfoOT* 61.4 1s
+0 U2M Sinkhorn + conditional (ablation) 52.7 1s
+1 U2M OT 56.4 1s
+1 U2M Sinkhorn 64.7 0s
+1 U2M GL-OT 65.4 6s
+1 U2M FGW 62.1 22s
+1 U2M Linear 63.4 1s
+1 U2M UOT 64.1 0s
+1 U2M F-InfoOT 67.8 0s
+1 U2M F-InfoOT* 62.4 1s
+1 U2M Sinkhorn + conditional (ablation) 54.2 1s
+2 U2M OT 56.5 1s
+2 U2M Sinkhorn 63.9 0s
+2 U2M GL-OT 64.3 4s
+2 U2M FGW 63.8 15s
+2 U2M Linear 62.9 1s
+2 U2M UOT 63.1 0s
+2 U2M F-InfoOT 69.0 0s
+2 U2M F-InfoOT* 61.9 1s
+2 U2M Sinkhorn + conditional (ablation) 53.7 1s
+3 U2M OT 56.7 1s
+3 U2M Sinkhorn 62.8 0s
+3 U2M GL-OT 63.1 5s
+3 U2M FGW 63.5 20s
+3 U2M Linear 63.2 1s
+3 U2M UOT 61.9 0s
+3 U2M F-InfoOT 68.5 0s
+3 U2M F-InfoOT* 63.1 1s
+3 U2M Sinkhorn + conditional (ablation) 53.2 1s
+4 U2M OT 56.3 1s
+4 U2M Sinkhorn 64.4 0s
+4 U2M GL-OT 65.0 4s
+4 U2M FGW 61.6 13s
+4 U2M Linear 64.9 1s
+4 U2M UOT 64.1 0s
+4 U2M F-InfoOT 68.5 0s
+4 U2M F-InfoOT* 61.6 1s
+4 U2M Sinkhorn + conditional (ablation) 53.9 1s

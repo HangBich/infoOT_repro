@@ -1,0 +1,43 @@
+{
+ "fig1": {
+  "OT (EMD)": {
+   "coherence": 0.5,
+   "mass_to_outliers": 0.024390243902439025
+  },
+  "Sinkhorn": {
+   "coherence": 0.49505648988274936,
+   "mass_to_outliers": 0.024390243862817344
+  },
+  "F-InfoOT": {
+   "coherence": 0.9761904761904762,
+   "mass_to_outliers": 0.023809523809523808
+  },
+  "proj barycentric": {
+   "acc": 0.975,
+   "n_pulled_to_outliers": 2
+  },
+  "proj conditional (h=0.1)": {
+   "acc": 0.9875,
+   "n_pulled_to_outliers": 0
+  },
+  "proj conditional, NEW points": {
+   "acc": 1.0,
+   "n_pulled_to_outliers": 0
+  }
+ },
+ "fig3": {
+  "coherence F-InfoOT plan": 0.8333335171663871,
+  "barycentric (h->0)": {
+   "acc": 0.85
+  },
+  "conditional h=0.1": {
+   "acc": 0.8666666666666667
+  },
+  "conditional h=0.3": {
+   "acc": 0.9833333333333333
+  },
+  "conditional h=0.5": {
+   "acc": 1.0
+  }
+ }
+}

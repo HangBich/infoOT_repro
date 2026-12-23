@@ -1,0 +1,814 @@
+== DA caltech dslr 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.6875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech dslr 0
+== DA caltech dslr 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8125
+== RT caltech dslr 1
+== DA caltech dslr 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech dslr 2
+== DA caltech dslr 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8125
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8125
+== RT caltech dslr 3
+== DA caltech dslr 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech dslr 4
+== DA caltech dslr 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech dslr 5
+== DA caltech dslr 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech dslr 6
+== DA caltech dslr 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.625
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.75
+== RT caltech dslr 7
+== DA caltech dslr 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.75
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8125
+== RT caltech dslr 8
+== DA caltech dslr 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.75
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.75
+== RT caltech dslr 9
+== DA caltech webcam 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT caltech webcam 0
+== DA caltech webcam 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+== RT caltech webcam 1
+== DA caltech webcam 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+== RT caltech webcam 2
+== DA caltech webcam 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+== RT caltech webcam 3
+== DA caltech webcam 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT caltech webcam 4
+== DA caltech webcam 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT caltech webcam 5
+== DA caltech webcam 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT caltech webcam 6
+== DA caltech webcam 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT caltech webcam 7
+== DA caltech webcam 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+== RT caltech webcam 8
+== DA caltech webcam 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8333333333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+== RT caltech webcam 9
+== DA caltech amazon 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+== RT caltech amazon 0
+== DA caltech amazon 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8958333333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech amazon 1
+== DA caltech amazon 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech amazon 2
+== DA caltech amazon 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8645833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.90625
+== RT caltech amazon 3
+== DA caltech amazon 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9479166666666666
+== RT caltech amazon 4
+== DA caltech amazon 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9166666666666666
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9583333333333334
+== RT caltech amazon 5
+== DA caltech amazon 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9583333333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.96875
+== RT caltech amazon 6
+== DA caltech amazon 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8541666666666666
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech amazon 7
+== DA caltech amazon 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8958333333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT caltech amazon 8
+== DA caltech amazon 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.90625
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.90625
+== RT caltech amazon 9
+== DA dslr caltech 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7256637168141593
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8053097345132744
+== RT dslr caltech 0
+== DA dslr caltech 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.911504424778761
+== RT dslr caltech 1
+== DA dslr caltech 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8230088495575221
+== RT dslr caltech 2
+== DA dslr caltech 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.831858407079646
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8672566371681416
+== RT dslr caltech 3
+== DA dslr caltech 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8584070796460177
+== RT dslr caltech 4
+== DA dslr caltech 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7787610619469026
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8584070796460177
+== RT dslr caltech 5
+== DA dslr caltech 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8053097345132744
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8495575221238938
+== RT dslr caltech 6
+== DA dslr caltech 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8407079646017699
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8672566371681416
+== RT dslr caltech 7
+== DA dslr caltech 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7787610619469026
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7610619469026548
+== RT dslr caltech 8
+== DA dslr caltech 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8584070796460177
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8672566371681416
+== RT dslr caltech 9
+== DA dslr webcam 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 1.0
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+== RT dslr webcam 0
+== DA dslr webcam 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8333333333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+== RT dslr webcam 1
+== DA dslr webcam 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT dslr webcam 2
+== DA dslr webcam 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+== RT dslr webcam 3
+== DA dslr webcam 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9
+== RT dslr webcam 4
+== DA dslr webcam 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT dslr webcam 5
+== DA dslr webcam 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 1.0
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT dslr webcam 6
+== DA dslr webcam 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT dslr webcam 7
+== DA dslr webcam 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+== RT dslr webcam 8
+== DA dslr webcam 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT dslr webcam 9
+== DA dslr amazon 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7916666666666666
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+== RT dslr amazon 0
+== DA dslr amazon 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8020833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9166666666666666
+== RT dslr amazon 1
+== DA dslr amazon 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.90625
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT dslr amazon 2
+== DA dslr amazon 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8125
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9166666666666666
+== RT dslr amazon 3
+== DA dslr amazon 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8645833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT dslr amazon 4
+== DA dslr amazon 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8854166666666666
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9479166666666666
+== RT dslr amazon 5
+== DA dslr amazon 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.96875
+== RT dslr amazon 6
+== DA dslr amazon 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8229166666666666
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT dslr amazon 7
+== DA dslr amazon 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.84375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+== RT dslr amazon 8
+== DA dslr amazon 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8645833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.90625
+== RT dslr amazon 9
+== DA webcam caltech 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7433628318584071
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7345132743362832
+== RT webcam caltech 0
+== DA webcam caltech 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.831858407079646
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8761061946902655
+== RT webcam caltech 1
+== DA webcam caltech 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7964601769911505
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+== RT webcam caltech 2
+== DA webcam caltech 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8495575221238938
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+== RT webcam caltech 3
+== DA webcam caltech 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7699115044247787
+== RT webcam caltech 4
+== DA webcam caltech 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7876106194690266
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7433628318584071
+== RT webcam caltech 5
+== DA webcam caltech 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7787610619469026
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8053097345132744
+== RT webcam caltech 6
+== DA webcam caltech 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7964601769911505
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+== RT webcam caltech 7
+== DA webcam caltech 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7787610619469026
+== RT webcam caltech 8
+== DA webcam caltech 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8407079646017699
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8230088495575221
+== RT webcam caltech 9
+== DA webcam dslr 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.6875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT webcam dslr 0
+== DA webcam dslr 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.875
+== RT webcam dslr 1
+== DA webcam dslr 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8125
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.875
+== RT webcam dslr 2
+== DA webcam dslr 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT webcam dslr 3
+== DA webcam dslr 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT webcam dslr 4
+== DA webcam dslr 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 1.0
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT webcam dslr 5
+== DA webcam dslr 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.875
+== RT webcam dslr 6
+== DA webcam dslr 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8125
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.875
+== RT webcam dslr 7
+== DA webcam dslr 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 1.0
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT webcam dslr 8
+== DA webcam dslr 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.75
+== RT webcam dslr 9
+== DA webcam amazon 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.90625
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT webcam amazon 0
+== DA webcam amazon 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8854166666666666
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9479166666666666
+== RT webcam amazon 1
+== DA webcam amazon 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9583333333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.96875
+== RT webcam amazon 2
+== DA webcam amazon 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.90625
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.90625
+== RT webcam amazon 3
+== DA webcam amazon 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9583333333333334
+== RT webcam amazon 4
+== DA webcam amazon 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9583333333333334
+== RT webcam amazon 5
+== DA webcam amazon 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.96875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9583333333333334
+== RT webcam amazon 6
+== DA webcam amazon 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.90625
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT webcam amazon 7
+== DA webcam amazon 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9270833333333334
+== RT webcam amazon 8
+== DA webcam amazon 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.90625
+== RT webcam amazon 9
+P@1: 0.8
+P@5: 0.8266666666666667
+P@15: 0.8222222222222223
+== DA amazon caltech 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7433628318584071
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7345132743362832
+== RT amazon caltech 0
+P@1: 0.84375
+P@5: 0.8666666666666664
+P@15: 0.8777777777777779
+== DA amazon caltech 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8584070796460177
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8230088495575221
+== RT amazon caltech 1
+P@1: 0.8854166666666666
+P@5: 0.8770833333333333
+P@15: 0.8833333333333333
+== DA amazon caltech 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8230088495575221
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8495575221238938
+== RT amazon caltech 2
+P@1: 0.8645833333333334
+P@5: 0.9124999999999998
+P@15: 0.9173611111111111
+== DA amazon caltech 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8938053097345132
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8407079646017699
+== RT amazon caltech 3
+P@1: 0.8229166666666666
+P@5: 0.8499999999999998
+P@15: 0.8430555555555553
+== DA amazon caltech 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8495575221238938
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7699115044247787
+== RT amazon caltech 4
+P@1: 0.84375
+P@5: 0.8895833333333331
+P@15: 0.8916666666666665
+== DA amazon caltech 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.7256637168141593
+== RT amazon caltech 5
+P@1: 0.84375
+P@5: 0.9125
+P@15: 0.9152777777777777
+== DA amazon caltech 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8584070796460177
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8230088495575221
+== RT amazon caltech 6
+P@1: 0.9166666666666666
+P@5: 0.9375
+P@15: 0.9402777777777777
+== DA amazon caltech 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8849557522123894
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8584070796460177
+== RT amazon caltech 7
+P@1: 0.8645833333333334
+P@5: 0.8937499999999999
+P@15: 0.8930555555555556
+== DA amazon caltech 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8141592920353983
+== RT amazon caltech 8
+P@1: 0.9166666666666666
+P@5: 0.8999999999999999
+P@15: 0.8993055555555554
+== DA amazon caltech 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8672566371681416
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8849557522123894
+== RT amazon caltech 9
+P@1: 0.8541666666666666
+P@5: 0.8770833333333333
+P@15: 0.8770833333333333
+== DA amazon dslr 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.6875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT amazon dslr 0
+P@1: 0.875
+P@5: 0.8645833333333334
+P@15: 0.7215277777777774
+== DA amazon dslr 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8125
+== RT amazon dslr 1
+P@1: 0.8645833333333334
+P@5: 0.8645833333333334
+P@15: 0.7333333333333331
+== DA amazon dslr 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.75
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8125
+== RT amazon dslr 2
+P@1: 0.8958333333333334
+P@5: 0.8833333333333333
+P@15: 0.7472222222222218
+== DA amazon dslr 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8125
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.875
+== RT amazon dslr 3
+P@1: 0.84375
+P@5: 0.8499999999999998
+P@15: 0.7284722222222219
+== DA amazon dslr 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.875
+== RT amazon dslr 4
+P@1: 0.90625
+P@5: 0.8999999999999998
+P@15: 0.7458333333333332
+== DA amazon dslr 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT amazon dslr 5
+P@1: 0.9375
+P@5: 0.8916666666666667
+P@15: 0.7263888888888883
+== DA amazon dslr 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9375
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT amazon dslr 6
+P@1: 0.90625
+P@5: 0.8874999999999998
+P@15: 0.794444444444444
+== DA amazon dslr 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.625
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8125
+== RT amazon dslr 7
+P@1: 0.8645833333333334
+P@5: 0.8562499999999998
+P@15: 0.7201388888888886
+== DA amazon dslr 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.75
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9375
+== RT amazon dslr 8
+P@1: 0.8958333333333334
+P@5: 0.8541666666666666
+P@15: 0.7194444444444442
+== DA amazon dslr 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.875
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.75
+== RT amazon dslr 9
+P@1: 0.8541666666666666
+P@5: 0.8395833333333335
+P@15: 0.7256944444444442
+== DA amazon webcam 0
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT amazon webcam 0
+P@1: 0.8645833333333334
+P@5: 0.875
+P@15: 0.8652777777777779
+== DA amazon webcam 1
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+== RT amazon webcam 1
+P@1: 0.8645833333333334
+P@5: 0.8520833333333333
+P@15: 0.8409722222222222
+== DA amazon webcam 2
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9
+== RT amazon webcam 2
+P@1: 0.8854166666666666
+P@5: 0.8875000000000001
+P@15: 0.8708333333333335
+== DA amazon webcam 3
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.7666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9
+== RT amazon webcam 3
+P@1: 0.7916666666666666
+P@5: 0.7958333333333334
+P@15: 0.8118055555555554
+== DA amazon webcam 4
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+== RT amazon webcam 4
+P@1: 0.875
+P@5: 0.8729166666666667
+P@15: 0.8687499999999999
+== DA amazon webcam 5
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+== RT amazon webcam 5
+P@1: 0.8854166666666666
+P@5: 0.8895833333333333
+P@15: 0.8631944444444444
+== DA amazon webcam 6
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.9333333333333333
+== RT amazon webcam 6
+P@1: 0.9166666666666666
+P@5: 0.9187499999999998
+P@15: 0.9229166666666666
+== DA amazon webcam 7
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 1.0
+== RT amazon webcam 7
+P@1: 0.84375
+P@5: 0.8520833333333334
+P@15: 0.8527777777777775
+== DA amazon webcam 8
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.9
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+== RT amazon webcam 8
+P@1: 0.8645833333333334
+P@5: 0.8583333333333333
+P@15: 0.8520833333333333
+== DA amazon webcam 9
+InfoOT Barycentric Proj
+[!] 1-NN Accuracy: 0.8666666666666667
+InfoOT Conditional Proj
+[!] 1-NN Accuracy: 0.8333333333333334
+== RT amazon webcam 9
+P@1: 0.8333333333333334
+P@5: 0.8458333333333333
+P@15: 0.8416666666666667
+DONE
