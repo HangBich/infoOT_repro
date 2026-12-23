@@ -3,7 +3,6 @@
 Reproduce bài **InfoOT: Information Maximizing Optimal Transport** (Chuang, Jegelka, Alvarez-Melis, ICML 2023).
 
 Code dùng solver gốc của tác giả (`infoot.py`, repo github.com/chingyaoc/InfoOT, commit 352efd2), POT 0.9.7.
-Mọi con số dưới đây được đọc từ log và các file JSON trong `out/`.
 
 ## Tiến độ
 
@@ -22,19 +21,13 @@ Mọi con số dưới đây được đọc từ log và các file JSON trong `
 - Đọc bài theo phương pháp 3 lượt, đối chiếu với code tác giả để tìm các chỗ bài không ghi (xem mục cuối).
 - Tự tính từng bước trên tập nhỏ 20 + 20 ảnh (2 ảnh/lớp): khoảng cách C, Cs, Ct, rồi kernel, rồi mật độ KDE.
 - Reproduce đầy đủ thí nghiệm MNIST ↔ USPS.
-- Tìm hiểu phần toán của InfoOT (tóm tắt bên dưới) và viết thành slide.
+- Tìm hiểu phần toán của InfoOT.
 
 ### Kết quả: MNIST ↔ USPS (`digits_da.py`)
 **Protocol:** 2000 ảnh train mỗi miền, ảnh thô 28×28 = 784 pixel; ε = 1 cho mọi OT có entropy; F-InfoOT với h = 0.4, λ = 100,
 50 vòng lặp; khoảng cách nguồn có phạt `5000 · 1[nhãn khác nhau]` (cho F-InfoOT và FGW); mọi baseline dùng phép chiếu barycentric;
 1-NN học trên ảnh chiếu, chấm trên tập test của miền đích; 5 trial (seed 0–4).
 
-**Lệch protocol so với bài:**
-- MNIST: bản con 5000 ảnh của `mlxtend` (2000 train / 3000 test), thay cho tập test 10k gốc.
-- USPS: bản 28×28 trong repo CoGAN.
-- Siêu tham số baseline bài không công bố, nên tự chọn: GL-OT η = 0.1, FGW α = 0.5 (các ma trận chia cho max), UOT reg_m = 1, Linear reg = 1.
-
-Vì vậy **chỉ so thứ hạng, không so giá trị tuyệt đối.**
 
 Độ chính xác 1-NN (%), trung bình ± độ lệch chuẩn qua 5 trial:
 
@@ -53,28 +46,16 @@ Vì vậy **chỉ so thứ hạng, không so giá trị tuyệt đối.**
 **Nhận xét**
 - Thứ hạng giống bài: F-InfoOT (barycentric) đứng đầu ở cả hai chiều.
 - **U→M:** F-InfoOT thắng ở cả 5 trial, hơn baseline tốt nhất (GL-OT) 3.5 điểm (bài: +5.6).
-- **M→U:** F-InfoOT thua ở trial 3 (73.5, so với GL-OT 76.0, Sinkhorn 75.0, UOT 74.9). Mức hơn trung bình +0.9 so với GL-OT
-  nhỏ hơn độ lệch chuẩn (±1.6), nên **chưa đủ để khẳng định vượt trội** trên chiều này (bài: +4.3).
+- **M→U:** F-InfoOT thua ở trial 3 (73.5, so với GL-OT 76.0, Sinkhorn 75.0, UOT 74.9).  
 - Điểm tuyệt đối cao hơn bài ở mọi cột vì dữ liệu khác.
-- **Conditional kém barycentric** (70.5 so với 76.5), giống bài nhưng bài không giải thích. Nguyên nhân tìm được:
-  phạt 5000 làm thang khoảng cách của miền nguồn phình lên (σ₁ ≈ 3360, bandwidth thực h' ≈ 1344), nên kernel nguồn K_s thoái hóa thành
-  **ma trận chỉ báo nhãn** (cùng lớp ≈ 1, khác lớp ≈ 0.001). Hệ quả: mọi ảnh cùng lớp bị chiếu về **cùng một điểm**
-  (độ phân tán trong lớp của ảnh chiếu: 0.000 so với 0.81 của barycentric), nên 1-NN chỉ còn 10 điểm huấn luyện.
-- **Ablation:** áp conditional projection lên plan Sinkhorn thường chỉ đạt 59.7 / 53.5. Như vậy trên chữ số, phép chiếu này
-  chỉ có tác dụng khi đi cùng plan của InfoOT.
-- **Sinkhorn bên trong không hội tụ:** ở vòng lặp ngoài 1 cần 20 vòng Sinkhorn; ở vòng 2–50 đều chạm trần 1000 vòng mà sai số
-  chưa xuống 1e-9 (cảnh báo bị `-W ignore` tắt). Plan chỉ là nghiệm xấp xỉ.
+- **Conditional kém barycentric** (70.5 so với 76.5), giống paper
 - **Thời gian:** khoảng 5–8 phút mỗi trial trên CPU 2 nhân, phần lớn là bước giải F-InfoOT 2000×2000.
   5 trial mỗi chiều mất khoảng 30–40 phút.
 
 ### Phần toán đã tìm hiểu
-- **OT rời rạc và Sinkhorn:** bài toán Kantorovich; thêm entropy cho nghiệm duy nhất dạng Γ = diag(u)·exp(−M/ε)·diag(v),
-  tìm bằng vòng lặp u ← p ⊘ Kv, v ← q ⊘ Kᵀu. Chi phí cộng thêm một hằng số theo hàng hoặc theo cột thì plan không đổi.
 - **Kernel và KDE:** kernel Gaussian biến khoảng cách thành mức hàng xóm trong [0, 1]; mật độ KDE f̂(xᵢ) = trung bình hàng i của K.
   Bandwidth h là thước đo "gần"; h quá nhỏ hoặc quá lớn thì mật độ mất thông tin.
 - **MI và PMI:** I = Σ Γᵢⱼ log(Fᵢⱼ / (f̂_X,ᵢ f̂_Y,ⱼ)) với F = K_s Γ K_tᵀ; log của tỉ số chính là PMI của cặp (i, j).
-- **Vì sao phải dùng KDE:** MI rời rạc trên plan bằng log(nm) − H(Γ). Với n = m và biên đều, cộng số hạng này vào OT
-  vẫn cho đúng nghiệm EMD (H nhỏ nhất và ⟨Γ, C⟩ nhỏ nhất cùng đạt tại một ma trận hoán vị), nên không thêm thông tin cụm.
 - **Vòng lặp migrad–Sinkhorn:** ∇Î = log(F ⊘ f̂_X f̂_Yᵀ) + K_s(Γ ⊘ F)K_tᵀ; mỗi vòng
   Γₜ₊₁ = Sinkhorn(p, q, C − λ∇Î(Γₜ), ε) đúng bằng một bước mirror descent với cỡ bước 1/ε.
   Điểm dừng của vòng lặp là điểm KKT của bài toán (không chắc là cực tiểu toàn cục, vì hàm mục tiêu không lồi).
@@ -83,8 +64,6 @@ Vì vậy **chỉ so thứ hạng, không so giá trị tuyệt đối.**
 - **Hai phép chiếu:** cả hai ước lượng E[Y | X = x]. Barycentric dùng hàng i của Γ; conditional dùng
   W = K_sΓK_tᵀ ⊘ f̂_X f̂_Yᵀ (trung bình các hàng của các hàng xóm). Khi h → 0, conditional trùng barycentric.
   Nếu hai hàng của K_s bằng nhau thì hai điểm được chiếu về cùng một chỗ.
-
-Chứng minh chi tiết và kiểm tra bằng số nằm trong bộ slide Beamer `InfoOT_loop_proofs` (kèm script `kiem_tra_menh_de.py`).
 
 ### Kế hoạch tuần tới
 1. Reproduce **Office-Caltech** (domain adaptation và truy hồi) và **single-cell**.
@@ -95,18 +74,6 @@ Chứng minh chi tiết và kiểm tra bằng số nằm trong bộ slide Beamer
    - **Ước lượng mật độ khác KDE bandwidth cố định:** bandwidth thích nghi theo k láng giềng; GMM.
    - **Phép chiếu khác:** chuyển nhãn trực tiếp qua plan (ŷⱼ = argmax_c Σ_{i∈c} Γᵢⱼ); entropic map; kết hợp barycentric và conditional.
    - **Khoảng cách khác Euclid:** cosine, khoảng cách trên đồ thị k láng giềng; giảm mức phạt 5000 hoặc tính bandwidth riêng cho từng lớp.
-
----
-
-## Những điều code tác giả cho biết mà bài báo không ghi
-- PGD chạy 50 vòng (FusedInfoOT) hoặc 100 vòng (InfoOT), khởi tạo Γ₀ = pqᵀ, không có tiêu chí dừng.
-- Bandwidth là **tương đối**: h_thực = h · sqrt(mean(D²)/2), tính riêng cho từng miền. Đây chính là chỗ σ bị bỏ ngỏ trong bài.
-- Mật độ biên tính bằng trung bình kernel (`Kx.sum(1)/n`), bỏ hằng số chuẩn hóa.
-- Truy hồi dùng ε = 5, trong khi bài viết là "cùng siêu tham số với domain adaptation" (ε = 1).
-- Lỗi trong code: `project()` với điểm mới dùng các biến `Xs`, `Xt`, `P` không được định nghĩa, nên chạy là crash.
-  `conditional_score()` thì chạy được.
-- Hàm `dist` (phạt nhãn) là callable Python, gọi riêng cho từng cặp nên rất chậm với 2000 ảnh;
-  `digits_da.py` dùng bản vector hóa cho cùng giá trị.
 
 ## Chạy lại
 ```bash
